@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-image: linear-gradient(90deg, #2ba286, #7153e2);
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    height: 100vh;
+}
+
+.search {
+    position: relative;
+    height: 50px;
+    border-radius: 12px;
+}
+
+.search input {
+    background-color: #fff;
+    border: 0;
+    font-size: 18px;
+    padding: 15px;
+    height: 50px;
+    width: 50px;
+    transition: width 0.3s ease;
+    border-radius: 12px;
+}
+
+.btn {
+    background-color: #ffff;
+    border: 0;
+    cursor: pointer;
+    font-size: 24px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 50px;
+    width: 50px;
+    transition: transform 0.3s ease;
+    border-radius: 12px;
+}
+
+.btn:focus, input:focus {
+    outline: none;
+}
+
+.search.active input {
+    width: 200px;
+    border-radius: 12px 0 0 12px;
+}
+
+.search.active .btn {
+    transform: translateX(198px);
+    border-radius: 0 12px 12px 0;
+}
